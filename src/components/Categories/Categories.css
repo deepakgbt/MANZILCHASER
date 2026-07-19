@@ -1,0 +1,200 @@
+.categories-section {
+  padding: 60px 0;
+  background-color: var(--bg-main);
+  transition: var(--transition);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.section-title {
+  font-size: var(--fs-h2);
+  font-weight: 800;
+  color: var(--text-title);
+}
+
+.view-all-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.view-all-link:hover {
+  color: var(--primary-hover);
+  gap: 12px;
+}
+
+/* Category Grid Settings */
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Default to 4 columns on standard desktop layout */
+  gap: 20px;
+}
+
+/* Card design */
+.category-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary);
+}
+
+/* Icon Wrappers */
+.category-icon-wrapper {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.category-icon-wrapper.blue {
+  background-color: rgba(26, 115, 232, 0.1);
+  color: var(--primary);
+}
+.category-icon-wrapper.green {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: #10b981;
+}
+.category-icon-wrapper.purple {
+  background-color: rgba(139, 92, 246, 0.1);
+  color: #8b5cf6;
+}
+.category-icon-wrapper.orange {
+  background-color: rgba(249, 115, 22, 0.1);
+  color: #f97316;
+}
+.category-icon-wrapper.teal {
+  background-color: rgba(20, 184, 166, 0.1);
+  color: #14b8a6;
+}
+.category-icon-wrapper.pink {
+  background-color: rgba(236, 72, 153, 0.1);
+  color: #ec4899;
+}
+
+/* Details styling */
+.category-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.category-card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-title);
+  margin-bottom: 4px;
+}
+
+.category-jobs-count {
+  font-size: 0.85rem;
+  color: var(--text-body);
+  font-weight: 500;
+}
+
+/* Hover background transitions for cards */
+.category-card:hover .category-icon-wrapper.blue {
+  background-color: var(--primary);
+  color: #ffffff;
+}
+.category-card:hover .category-icon-wrapper.green {
+  background-color: #10b981;
+  color: #ffffff;
+}
+.category-card:hover .category-icon-wrapper.purple {
+  background-color: #8b5cf6;
+  color: #ffffff;
+}
+.category-card:hover .category-icon-wrapper.orange {
+  background-color: #f97316;
+  color: #ffffff;
+}
+.category-card:hover .category-icon-wrapper.teal {
+  background-color: #14b8a6;
+  color: #ffffff;
+}
+.category-card:hover .category-icon-wrapper.pink {
+  background-color: #ec4899;
+  color: #ffffff;
+}
+
+/* BREAKPOINT CONFIGURATION FOR GRID */
+
+/* Ultra-wide monitors (1440px+) can display 6 columns to span full width */
+@media (min-width: 1440px) {
+  .categories-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+/* Desktop layout (992px to 1440px) -> Exactly 4 columns */
+@media (max-width: 1440px) and (min-width: 992px) {
+  .categories-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Tablet layout (576px to 992px) -> Exactly 2 columns */
+@media (max-width: 992px) and (min-width: 576px) {
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+  .category-card {
+    padding: 20px;
+  }
+}
+
+/* Mobile layout (below 576px) -> Exactly 1 column */
+@media (max-width: 576px) {
+  .categories-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .category-card {
+    padding: 16px;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+  }
+  .section-header {
+    margin-bottom: 24px;
+  }
+}
+
+@media (max-width: 425px) {
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .category-card {
+    padding: 14px;
+  }
+}
+
+@media (max-width: 320px) {
+  .category-card-title {
+    font-size: 0.95rem;
+  }
+}

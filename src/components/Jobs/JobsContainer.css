@@ -1,0 +1,343 @@
+.jobs-section {
+  padding: 60px 0 100px 0;
+  background-color: var(--bg-main);
+  transition: var(--transition);
+}
+
+.jobs-header-title {
+  margin-bottom: 32px;
+}
+
+/* REQUIRED CSS: Job container grid */
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+  align-items: stretch;
+  width: 100%;
+}
+
+/* REQUIRED CSS: Job card flex */
+.job-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  min-height: 380px;
+  
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  transition: var(--transition);
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.job-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary);
+}
+
+/* REQUIRED CSS: Job card inner text content wrapper */
+.job-card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Card Top Section inside flex content */
+.job-card-top {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 130px; /* Fixed height for top section to align middle section */
+  box-sizing: border-box;
+}
+
+.job-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.job-logo.brand {
+  background-color: #0a1128;
+}
+.job-logo.code {
+  background-color: #f97316;
+  color: #ffffff;
+}
+.job-logo.design {
+  background-color: #10b981;
+  color: #ffffff;
+}
+
+.m-logo-inner {
+  width: 24px;
+  height: 24px;
+}
+
+.job-title-company-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.job-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-title);
+  line-height: 1.3;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.job-company {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+/* Card Middle Section inside flex content */
+.job-card-middle {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 110px; /* Fixed height for middle section to align bottom section */
+  box-sizing: border-box;
+}
+
+.job-location, .job-salary {
+  font-size: 0.85rem;
+  color: var(--text-body);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meta-icon {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.job-type-badge {
+  background-color: var(--primary-light);
+  color: var(--primary);
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 600;
+  align-self: flex-start;
+  margin-top: 4px;
+}
+
+/* Card Bottom Section inside flex content */
+.job-card-posted {
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+  margin-bottom: 12px;
+}
+
+.job-posted-time {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* REQUIRED CSS: Apply Now button */
+.job-card button {
+  margin-top: auto;
+  width: 100%;
+}
+
+.btn-apply {
+  background-color: var(--primary);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  text-align: center;
+}
+
+.btn-apply:hover {
+  background-color: var(--primary-hover);
+  box-shadow: 0 4px 12px rgba(26, 115, 232, 0.25);
+  transform: translateY(-1px);
+}
+
+/* Why Join Card Sidebar design matching layout height rules */
+.why-join-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  min-height: 380px;
+  
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  box-sizing: border-box;
+}
+
+.why-join-card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.why-join-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text-title);
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.why-join-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.why-join-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.why-icon-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--primary-light);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.why-join-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.why-item-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-title);
+  margin-bottom: 2px;
+}
+
+.why-item-desc {
+  font-size: 0.8rem;
+  color: var(--text-body);
+}
+
+.btn-explore-opps {
+  width: 100%;
+  background-color: var(--primary);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  text-align: center;
+  margin-top: auto; /* Anchored button */
+}
+
+.btn-explore-opps:hover {
+  background-color: var(--primary-hover);
+  box-shadow: 0 4px 12px rgba(26, 115, 232, 0.25);
+  transform: translateY(-1px);
+}
+
+
+/* BREAKPOINT COLUMN MAPPINGS */
+
+/* Desktop (1024px+) -> 3 cards per row. Why Join Us spans 3 columns below. */
+@media (min-width: 1024px) {
+  .jobs-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .why-join-card {
+    grid-column: span 3;
+    padding: 32px;
+  }
+  .why-join-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+/* Tablet (768px-1023px) -> 2 cards per row. Why Join Us spans 2 columns. */
+@media (max-width: 1023px) and (min-width: 768px) {
+  .jobs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .why-join-card {
+    grid-column: span 2;
+    padding: 32px;
+  }
+  .why-join-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+/* Mobile (320px-767px) -> 1 card per row. Stacked. */
+@media (max-width: 767px) {
+  .jobs-section {
+    padding: 40px 0 60px 0;
+  }
+  .jobs-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .why-join-card {
+    grid-column: span 1;
+    padding: 24px;
+  }
+  .job-card {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 425px) {
+  .jobs-grid {
+    gap: 20px;
+  }
+  .job-card {
+    padding: 20px;
+  }
+  .why-join-card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 320px) {
+  .job-card {
+    padding: 16px;
+  }
+  .why-join-card {
+    padding: 16px;
+  }
+}
